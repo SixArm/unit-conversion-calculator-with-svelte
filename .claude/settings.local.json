@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__svelte__list-sections",
+      "WebSearch",
+      "mcp__svelte__get-documentation",
+      "WebFetch(domain:daisyui.com)",
+      "Bash(pnpm add:*)",
+      "Bash(ls:*)",
+      "Bash(pnpm --version:*)",
+      "Bash(pnpm:*)",
+      "Bash(npx @inlang/paraglide-js compile:*)",
+      "mcp__svelte__svelte-autofixer"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "svelte"
+  ]
+}
